@@ -1,0 +1,18 @@
+# ~/.codex/config.toml
+# Codex CLI MCP servers. Copy the blocks you need; nothing here holds a real secret.
+
+[mcp_servers.filesystem]
+command = "npx"
+args = ["-y", "@modelcontextprotocol/server-filesystem", "/absolute/path/to/your/workspace"]
+startup_timeout_ms = 20000
+
+[mcp_servers.github]
+command = "npx"
+args = ["-y", "@modelcontextprotocol/server-github"]
+env = { GITHUB_PERSONAL_ACCESS_TOKEN = "ghp_replace_me" }
+
+# A remote server that speaks HTTP directly (no local process).
+# Codex expects `url` plus `bearer_token_env_var` for hosted servers.
+[mcp_servers.linear]
+url = "https://mcp.linear.app/mcp"
+bearer_token_env_var = "LINEAR_API_KEY"

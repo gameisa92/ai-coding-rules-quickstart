@@ -14,6 +14,30 @@ Written and maintained by [TechPulse Daily](https://techpulsedaily92.blogspot.co
 
 Claude Code reads `AGENTS.md` in place of `CLAUDE.md` when a repository has no `CLAUDE.md`, so a team can keep one `AGENTS.md` at the root and add a thin `CLAUDE.md` only for Claude-specific hooks and subagent notes.
 
+## MCP server configs
+
+Ready-to-copy MCP configs for the same three agents, placeholders instead of secrets:
+
+| File | Agent | Where it goes |
+| --- | --- | --- |
+| [`mcp-configs/claude-mcp-example.json`](mcp-configs/claude-mcp-example.json) | Claude Code | `.mcp.json` at the repo root, or user scope |
+| [`mcp-configs/codex-config-example.toml`](mcp-configs/codex-config-example.toml) | Codex CLI | `~/.codex/config.toml` |
+| [`mcp-configs/cursor-mcp-example.json`](mcp-configs/cursor-mcp-example.json) | Cursor | `.cursor/mcp.json` |
+
+One trap worth knowing before you copy: in Claude Code a server entry with a `url` but no `type` is read as stdio, so the tools never appear. Remote servers need `"type": "http"`. Details in [`mcp-configs/README.md`](mcp-configs/README.md) and the [MCP setup guide](https://techpulsedaily92.blogspot.com/2026/12/how-to-connect-mcp-servers-to-claude.html).
+
+## Quick reference
+
+| What you want | Go here |
+| --- | --- |
+| See what an agent costs per month | [AI Coding Cost Calculator (2026)](https://techpulsedaily92.blogspot.com/p/ai-coding-cost-calculator-2026.html) |
+| Generate `CLAUDE.md` / `AGENTS.md` in the browser | [AI Coding Rules Generator](https://techpulsedaily92.blogspot.com/p/ai-coding-rules-generator-claudemd.html) |
+| Copy the three rule files | This repo, top level |
+| Copy MCP configs | [`mcp-configs/`](mcp-configs/) |
+| Get the PDF walkthrough | [Free 3-template Quickstart, $0+](https://jongho15.gumroad.com/l/ai-coding-rules-quickstart) |
+| Hooks, path-scoped rules, review skill, 5 task prompts | [Starter Kit, $12 or $8.40 with `LAUNCH30`](https://jongho15.gumroad.com/l/ai-coding-starter-kit/LAUNCH30) |
+| Guides | [CLAUDE.md / AGENTS.md](https://techpulsedaily92.blogspot.com/2026/12/how-to-write-effective-claudemd-and.html) · [MCP setup](https://techpulsedaily92.blogspot.com/2026/12/how-to-connect-mcp-servers-to-claude.html) · [Codex vs Antigravity vs Claude Code](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-openai-codex-cli-vs.html) · [API pricing: Opus 5.5 vs Astra vs Carbon](https://techpulsedaily92.blogspot.com/2026/12/claude-opus-55-vs-gpt-63-astra-vs.html) |
+
 ## Three rules that matter more than the template
 
 1. **Stay under 200 lines.** Longer files cost context on every request and are followed less reliably. Move path-specific rules into `.claude/rules/` or a nested `AGENTS.md`.
@@ -33,8 +57,10 @@ The **[Full 15-Template AI Coding Agent Starter Kit](https://jongho15.gumroad.co
 ## Guides on the blog
 
 - [How to Write Effective CLAUDE.md and AGENTS.md Files for AI Coding Agents (2026 Guide)](https://techpulsedaily92.blogspot.com/2026/12/how-to-write-effective-claudemd-and.html)
+- [How to Connect MCP Servers to Claude Code, Codex CLI and Cursor (2026)](https://techpulsedaily92.blogspot.com/2026/12/how-to-connect-mcp-servers-to-claude.html)
 - [Claude Code vs OpenAI Codex CLI vs Google Antigravity CLI (2026)](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-openai-codex-cli-vs.html)
 - [Claude Code vs Cursor vs GitHub Copilot: what the plans actually cost](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-cursor-vs-github-copilot.html)
+- [Claude Opus 5.5 vs GPT-6.3 Astra vs Gemini 4 Carbon: API pricing and caching](https://techpulsedaily92.blogspot.com/2026/12/claude-opus-55-vs-gpt-63-astra-vs.html)
 
 ## License
 
