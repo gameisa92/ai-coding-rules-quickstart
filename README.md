@@ -4,6 +4,15 @@ Free starter templates for the instruction files that AI coding agents read befo
 
 Written and maintained by [TechPulse Daily](https://techpulsedaily92.blogspot.com) — daily coverage of coding agents, their pricing and the workflows around them.
 
+**Start here:**
+
+| Need | Link |
+| --- | --- |
+| What your agent setup costs per month | [AI Coding Cost Calculator (2026)](https://techpulsedaily92.blogspot.com/p/ai-coding-cost-calculator-2026.html) |
+| A starter `CLAUDE.md` / `AGENTS.md` generated in the browser | [AI Coding Rules Generator](https://techpulsedaily92.blogspot.com/p/ai-coding-rules-generator-claudemd.html) |
+| The three templates in this repo plus a PDF walkthrough | [Free Quickstart, $0+](https://jongho15.gumroad.com/l/ai-coding-rules-quickstart) |
+| Hooks, path-scoped rules, review skill, 5 task prompts | [Starter Kit, $8.40 with `LAUNCH30`](https://jongho15.gumroad.com/l/ai-coding-starter-kit/LAUNCH30) (list $12) |
+
 ## What is inside
 
 | File | Read by | Use it when |
@@ -30,12 +39,8 @@ One trap worth knowing before you copy: in Claude Code a server entry with a `ur
 
 | What you want | Go here |
 | --- | --- |
-| See what an agent costs per month | [AI Coding Cost Calculator (2026)](https://techpulsedaily92.blogspot.com/p/ai-coding-cost-calculator-2026.html) |
-| Generate `CLAUDE.md` / `AGENTS.md` in the browser | [AI Coding Rules Generator](https://techpulsedaily92.blogspot.com/p/ai-coding-rules-generator-claudemd.html) |
 | Copy the three rule files | This repo, top level |
 | Copy MCP configs | [`mcp-configs/`](mcp-configs/) |
-| Get the PDF walkthrough | [Free 3-template Quickstart, $0+](https://jongho15.gumroad.com/l/ai-coding-rules-quickstart) |
-| Hooks, path-scoped rules, review skill, 5 task prompts | [Starter Kit, $12 or $8.40 with `LAUNCH30`](https://jongho15.gumroad.com/l/ai-coding-starter-kit/LAUNCH30) |
 | Guides | [CLAUDE.md / AGENTS.md](https://techpulsedaily92.blogspot.com/2026/12/how-to-write-effective-claudemd-and.html) · [MCP setup](https://techpulsedaily92.blogspot.com/2026/12/how-to-connect-mcp-servers-to-claude.html) · [Codex vs Antigravity vs Claude Code](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-openai-codex-cli-vs.html) · [API pricing: Opus 5.5 vs Astra vs Carbon](https://techpulsedaily92.blogspot.com/2026/12/claude-opus-55-vs-gpt-63-astra-vs.html) |
 
 ## Three rules that matter more than the template
