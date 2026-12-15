@@ -35,6 +35,17 @@ Ready-to-copy MCP configs for the same three agents, placeholders instead of sec
 
 One trap worth knowing before you copy: in Claude Code a server entry with a `url` but no `type` is read as stdio, so the tools never appear. Remote servers need `"type": "http"`. Details in [`mcp-configs/README.md`](mcp-configs/README.md) and the [MCP setup guide](https://techpulsedaily92.blogspot.com/2026/12/how-to-connect-mcp-servers-to-claude.html).
 
+## Hooks that enforce what Markdown cannot
+
+A rule in `CLAUDE.md` is context. Context gets summarized away in a long session, and a model under pressure can miss a sentence. A hook is a boundary it hits instead:
+
+| File | What it does |
+| --- | --- |
+| [`hooks-examples/pretooluse-guard.sh`](hooks-examples/pretooluse-guard.sh) | Blocks `rm -rf /`, `git reset --hard`, force-push, `DROP TABLE`, `npm publish`, `curl | sh`, and the same command run four times in ten minutes |
+| [`hooks-examples/settings-snippet.json`](hooks-examples/settings-snippet.json) | The `.claude/settings.json` entry that registers the hook |
+
+The loop rule pays for itself in a week: an agent rerunning the same failing command is not making progress, and every retry spends quota. Install steps, tuning variables and test commands are in [`hooks-examples/README.md`](hooks-examples/README.md).
+
 ## Quick reference
 
 | What you want | Go here |
