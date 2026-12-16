@@ -88,7 +88,7 @@ The **[Full 15-Template AI Coding Agent Starter Kit](https://jongho15.gumroad.co
 
 - [How to Write Effective CLAUDE.md and AGENTS.md Files for AI Coding Agents (2026 Guide)](https://techpulsedaily92.blogspot.com/2026/12/how-to-write-effective-claudemd-and.html)
 - [Claude Code Subagents & Git Worktrees: Running Parallel Sessions Without Colliding (2026)](https://techpulsedaily92.blogspot.com/2026/12/claude-code-subagents-and-git-worktrees.html)
-- [Claude Code Headless Mode and GitHub Actions: Running Agents in CI (2026)](https://techpulsedaily92.blogspot.com/2026/12/claude-code-headless-mode-and-github.html)
+- [Claude Code Headless Mode and GitHub Actions: CI/CD Automation Guide (2026)](https://techpulsedaily92.blogspot.com/2026/12/claude-code-headless-mode-and-github.html)
 - [How to Connect MCP Servers to Claude Code, Codex CLI and Cursor (2026)](https://techpulsedaily92.blogspot.com/2026/12/how-to-connect-mcp-servers-to-claude.html)
 - [Claude Code vs OpenAI Codex CLI vs Google Antigravity CLI (2026)](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-openai-codex-cli-vs.html)
 - [Claude Code vs Cursor vs GitHub Copilot: what the plans actually cost](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-cursor-vs-github-copilot.html)
