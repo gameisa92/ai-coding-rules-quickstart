@@ -46,13 +46,27 @@ A rule in `CLAUDE.md` is context. Context gets summarized away in a long session
 
 The loop rule pays for itself in a week: an agent rerunning the same failing command is not making progress, and every retry spends quota. Install steps, tuning variables and test commands are in [`hooks-examples/README.md`](hooks-examples/README.md).
 
+## Parallel sessions that do not collide
+
+Worktrees separate the files. They do not separate `.env`, so two sessions still bind the same port and migrate the same database. [`worktree-setup/worktree-init.sh`](worktree-setup/worktree-init.sh) copies the gitignored env files into a worktree and rewrites only the values that have to differ:
+
+| File | What it does |
+| --- | --- |
+| [`worktree-setup/worktree-init.sh`](worktree-setup/worktree-init.sh) | Gives the worktree its own `PORT`, database name and Redis index from a stable hash of its directory name |
+| [`worktree-setup/README.md`](worktree-setup/README.md) | Slot table, `--check` mode (fails on the main checkout, `main` branch, a shared database, or a port already answering) |
+
+```
+cd ../wt-alpha && bash worktree-init.sh && bash worktree-init.sh --check
+```
+
 ## Quick reference
 
 | What you want | Go here |
 | --- | --- |
 | Copy the three rule files | This repo, top level |
 | Copy MCP configs | [`mcp-configs/`](mcp-configs/) |
-| Guides | [CLAUDE.md / AGENTS.md](https://techpulsedaily92.blogspot.com/2026/12/how-to-write-effective-claudemd-and.html) · [MCP setup](https://techpulsedaily92.blogspot.com/2026/12/how-to-connect-mcp-servers-to-claude.html) · [Codex vs Antigravity vs Claude Code](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-openai-codex-cli-vs.html) · [API pricing: Opus 5.5 vs Astra vs Carbon](https://techpulsedaily92.blogspot.com/2026/12/claude-opus-55-vs-gpt-63-astra-vs.html) |
+| Give a worktree its own ports and database | [`worktree-setup/`](worktree-setup/) |
+| Guides | [CLAUDE.md / AGENTS.md](https://techpulsedaily92.blogspot.com/2026/12/how-to-write-effective-claudemd-and.html) · [MCP setup](https://techpulsedaily92.blogspot.com/2026/12/how-to-connect-mcp-servers-to-claude.html) · [Subagents and worktrees](https://techpulsedaily92.blogspot.com/2026/12/claude-code-subagents-and-git-worktrees.html) · [Headless mode and GitHub Actions](https://techpulsedaily92.blogspot.com/2026/12/claude-code-headless-mode-and-github.html) · [Codex vs Antigravity vs Claude Code](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-openai-codex-cli-vs.html) · [API pricing: Opus 5.5 vs Astra vs Carbon](https://techpulsedaily92.blogspot.com/2026/12/claude-opus-55-vs-gpt-63-astra-vs.html) |
 
 ## Three rules that matter more than the template
 
@@ -73,6 +87,8 @@ The **[Full 15-Template AI Coding Agent Starter Kit](https://jongho15.gumroad.co
 ## Guides on the blog
 
 - [How to Write Effective CLAUDE.md and AGENTS.md Files for AI Coding Agents (2026 Guide)](https://techpulsedaily92.blogspot.com/2026/12/how-to-write-effective-claudemd-and.html)
+- [Claude Code Subagents & Git Worktrees: Running Parallel Sessions Without Colliding (2026)](https://techpulsedaily92.blogspot.com/2026/12/claude-code-subagents-and-git-worktrees.html)
+- [Claude Code Headless Mode and GitHub Actions: Running Agents in CI (2026)](https://techpulsedaily92.blogspot.com/2026/12/claude-code-headless-mode-and-github.html)
 - [How to Connect MCP Servers to Claude Code, Codex CLI and Cursor (2026)](https://techpulsedaily92.blogspot.com/2026/12/how-to-connect-mcp-servers-to-claude.html)
 - [Claude Code vs OpenAI Codex CLI vs Google Antigravity CLI (2026)](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-openai-codex-cli-vs.html)
 - [Claude Code vs Cursor vs GitHub Copilot: what the plans actually cost](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-cursor-vs-github-copilot.html)
