@@ -93,6 +93,9 @@ The **[Full 15-Template AI Coding Agent Starter Kit](https://jongho15.gumroad.co
 - [Claude Code vs OpenAI Codex CLI vs Google Antigravity CLI (2026)](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-openai-codex-cli-vs.html)
 - [Claude Code vs Cursor vs GitHub Copilot: what the plans actually cost](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-cursor-vs-github-copilot.html)
 - [Claude Opus 5.5 vs GPT-6.3 Astra vs Gemini 4 Carbon: API pricing and caching](https://techpulsedaily92.blogspot.com/2026/12/claude-opus-55-vs-gpt-63-astra-vs.html)
+- [CodeRabbit vs Greptile vs GitHub Copilot Code Review (2026)](https://techpulsedaily92.blogspot.com/2026/12/coderabbit-vs-greptile-vs-github.html)
+- [GitHub Copilot Custom Instructions, Skills, Agents & Dotfiles Sync (2026)](https://techpulsedaily92.blogspot.com/2026/12/github-copilot-custom-instructions.html)
+- [Claude Code Cloud vs OpenAI Codex Cloud vs GitHub Copilot Cloud Agent (2026)](https://techpulsedaily92.blogspot.com/2026/12/claude-code-cloud-vs-openai-codex-cloud.html)
 
 ## License
 
