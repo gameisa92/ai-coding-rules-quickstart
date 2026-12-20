@@ -96,6 +96,9 @@ The **[Full 15-Template AI Coding Agent Starter Kit](https://jongho15.gumroad.co
 - [CodeRabbit vs Greptile vs GitHub Copilot Code Review (2026)](https://techpulsedaily92.blogspot.com/2026/12/coderabbit-vs-greptile-vs-github.html)
 - [GitHub Copilot Custom Instructions, Skills, Agents & Dotfiles Sync (2026)](https://techpulsedaily92.blogspot.com/2026/12/github-copilot-custom-instructions.html)
 - [Claude Code Cloud vs OpenAI Codex Cloud vs GitHub Copilot Cloud Agent (2026)](https://techpulsedaily92.blogspot.com/2026/12/claude-code-cloud-vs-openai-codex-cloud.html)
+- [OpenAI Launches GPT-Live-1.2: Full-Duplex Video, $0.07/min API Pricing, and First 'High' Bio/Chem Safety Rating](https://techpulsedaily92.blogspot.com/2026/12/openai-launches-gpt-live-12-full-duplex.html)
+- [Build a GPT-Live-1.2 WebRTC App (2026): Live Video, Delegation & Standby Cost Control](https://techpulsedaily92.blogspot.com/2026/12/build-gpt-live-12-webrtc-app-2026-live.html)
+- [OpenAI GPT-Live-1.2 vs Google Gemini Live vs ElevenLabs ElevenAgents (2026): Per-Minute Pricing, Silence Billing & Hidden Second Meters](https://techpulsedaily92.blogspot.com/2026/12/openai-gpt-live-12-vs-google-gemini.html)
 
 ## License
 
