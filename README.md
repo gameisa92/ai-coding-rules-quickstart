@@ -99,6 +99,9 @@ The **[Full 15-Template AI Coding Agent Starter Kit](https://jongho15.gumroad.co
 - [OpenAI Launches GPT-Live-1.2: Full-Duplex Video, $0.07/min API Pricing, and First 'High' Bio/Chem Safety Rating](https://techpulsedaily92.blogspot.com/2026/12/openai-launches-gpt-live-12-full-duplex.html)
 - [Build a GPT-Live-1.2 WebRTC App (2026): Live Video, Delegation & Standby Cost Control](https://techpulsedaily92.blogspot.com/2026/12/build-gpt-live-12-webrtc-app-2026-live.html)
 - [OpenAI GPT-Live-1.2 vs Google Gemini Live vs ElevenLabs ElevenAgents (2026): Per-Minute Pricing, Silence Billing & Hidden Second Meters](https://techpulsedaily92.blogspot.com/2026/12/openai-gpt-live-12-vs-google-gemini.html)
+- [Google Launches Gemini Helium: $1.50/$7.50 API, 1M Unified Context & 40% Fewer Output Tokens](https://techpulsedaily92.blogspot.com/2026/12/google-launches-gemini-helium-150750.html)
+- [Google Gemini Helium API Practical Guide (2026): Thinking Levels, Implicit Caching, Long Decodes & Video Routing](https://techpulsedaily92.blogspot.com/2026/12/google-gemini-helium-api-practical.html)
+- [Gemini Helium vs Claude Sonnet 5.5 vs GPT-6.1 Terra (2026): API Pricing, 272K Cliff, Caching & Benchmarks](https://techpulsedaily92.blogspot.com/2026/12/gemini-helium-vs-claude-sonnet-55-vs.html)
 
 ## License
 
