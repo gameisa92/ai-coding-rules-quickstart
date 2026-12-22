@@ -102,6 +102,9 @@ The **[Full 15-Template AI Coding Agent Starter Kit](https://jongho15.gumroad.co
 - [Google Launches Gemini Helium: $1.50/$7.50 API, 1M Unified Context & 40% Fewer Output Tokens](https://techpulsedaily92.blogspot.com/2026/12/google-launches-gemini-helium-150750.html)
 - [Google Gemini Helium API Practical Guide (2026): Thinking Levels, Implicit Caching, Long Decodes & Video Routing](https://techpulsedaily92.blogspot.com/2026/12/google-gemini-helium-api-practical.html)
 - [Gemini Helium vs Claude Sonnet 5.5 vs GPT-6.1 Terra (2026): API Pricing, 272K Cliff, Caching & Benchmarks](https://techpulsedaily92.blogspot.com/2026/12/gemini-helium-vs-claude-sonnet-55-vs.html)
+- [Anthropic Launches Claude Opus 5.6 & Sonnet 5.6: Same Pricing, Always-On Thinking & Major Coding Leap](https://techpulsedaily92.blogspot.com/2026/12/anthropic-launches-claude-opus-56.html)
+- [Claude Opus 5.6 & Sonnet 5.6 API Migration Guide (2026)](https://techpulsedaily92.blogspot.com/2026/12/claude-opus-56-sonnet-56-api-migration.html)
+- [Claude Opus 5.6 vs GPT-6.3 Astra vs Gemini 4 Neon (2026): Why Token Price Lies on Real Task Cost](https://techpulsedaily92.blogspot.com/2026/12/claude-opus-56-vs-gpt-63-astra-vs.html)
 
 ## License
 
