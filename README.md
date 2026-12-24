@@ -108,6 +108,9 @@ The **[Full 15-Template AI Coding Agent Starter Kit](https://jongho15.gumroad.co
 - [OpenAI Launches GPT-6.2 Cyber: 82.7% on ExploitBench Plus, 5x Fewer Tokens & Direct Binary Patching](https://techpulsedaily92.blogspot.com/2026/12/openai-launches-gpt-62-cyber-827-on.html)
 - [Claude Code Bash Sandboxing & Permissions Setup Guide (2026): deny → ask → allow, strictAllowlist & 60-Second Verification](https://techpulsedaily92.blogspot.com/2026/12/claude-code-bash-sandboxing-permissions.html)
 - [Claude Sonnet 5.6 vs Gemini Helium vs GPT-6.2 Sol (2026): API Pricing, 272K Cliff & Real Task Cost](https://techpulsedaily92.blogspot.com/2026/12/claude-sonnet-56-vs-gemini-helium-vs.html)
+- [Google DeepMind Security Oversight Agent: 4x Fewer Attacks, 30M+ Tool Calls Audited at ~$0.08 per Session](https://techpulsedaily92.blogspot.com/2026/12/google-deepmind-security-oversight.html)
+- [OpenAI Codex CLI config.toml, Sandbox Modes & Granular Approval Policy Setup Guide (2026)](https://techpulsedaily92.blogspot.com/2026/12/openai-codex-cli-configtoml-sandbox.html)
+- [Claude Haiku 5.5 vs GPT-6 Luna vs Gemini 3.5 Flash-Lite (2026): Same $0.10/$0.50 Price, Very Different 100K vs 272K Cliffs](https://techpulsedaily92.blogspot.com/2026/12/claude-haiku-55-vs-gpt-6-luna-vs-gemini_01625007953.html)
 
 ## License
 
