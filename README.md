@@ -111,6 +111,9 @@ The **[Full 15-Template AI Coding Agent Starter Kit](https://jongho15.gumroad.co
 - [Google DeepMind Security Oversight Agent: 4x Fewer Attacks, 30M+ Tool Calls Audited at ~$0.08 per Session](https://techpulsedaily92.blogspot.com/2026/12/google-deepmind-security-oversight.html)
 - [OpenAI Codex CLI config.toml, Sandbox Modes & Granular Approval Policy Setup Guide (2026)](https://techpulsedaily92.blogspot.com/2026/12/openai-codex-cli-configtoml-sandbox.html)
 - [Claude Haiku 5.5 vs GPT-6 Luna vs Gemini 3.5 Flash-Lite (2026): Same $0.10/$0.50 Price, Very Different 100K vs 272K Cliffs](https://techpulsedaily92.blogspot.com/2026/12/claude-haiku-55-vs-gpt-6-luna-vs-gemini_01625007953.html)
+- [METR Audited Anthropic's Internal AI Agents: 100M+ Transcripts, ~50,000 Ensembles an Hour, and 0 of 861 Attacks Flagged](https://techpulsedaily92.blogspot.com/2026/12/metr-audited-anthropics-internal-ai.html)
+- [Google Gemini CLI settings.json, TOML Policy Engine & Sandboxing Setup Guide (2026)](https://techpulsedaily92.blogspot.com/2026/12/google-gemini-cli-settingsjson-toml.html)
+- [Claude Code vs OpenAI Codex CLI vs Google Gemini CLI (2026): Real Pricing, 10-Ticket Benchmark & Which Agent Wins](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-openai-codex-cli-vs_017357439.html)
 
 ## License
 
