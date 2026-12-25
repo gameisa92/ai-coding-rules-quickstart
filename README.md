@@ -12,6 +12,7 @@ Written and maintained by [TechPulse Daily](https://techpulsedaily92.blogspot.co
 | A starter `CLAUDE.md` / `AGENTS.md` generated in the browser | [AI Coding Rules Generator](https://techpulsedaily92.blogspot.com/p/ai-coding-rules-generator-claudemd.html) |
 | The three templates in this repo plus a PDF walkthrough | [Free Quickstart, $0+](https://jongho15.gumroad.com/l/ai-coding-rules-quickstart) |
 | Hooks, path-scoped rules, review skill, 5 task prompts | [Starter Kit, $8.40 with `LAUNCH30`](https://jongho15.gumroad.com/l/ai-coding-starter-kit/LAUNCH30) (list $12) |
+| Sandbox and permission settings for Claude Code, Codex CLI and Gemini CLI | [3-CLI Sandboxing & Config Quick Matrix](cli-sandboxing-matrix.md) |
 
 ## What is inside
 
@@ -64,6 +65,7 @@ cd ../wt-alpha && bash worktree-init.sh && bash worktree-init.sh --check
 | What you want | Go here |
 | --- | --- |
 | Copy the three rule files | This repo, top level |
+| Sandbox and permission settings for the three CLIs | [`cli-sandboxing-matrix.md`](cli-sandboxing-matrix.md) |
 | Copy MCP configs | [`mcp-configs/`](mcp-configs/) |
 | Give a worktree its own ports and database | [`worktree-setup/`](worktree-setup/) |
 | Guides | [CLAUDE.md / AGENTS.md](https://techpulsedaily92.blogspot.com/2026/12/how-to-write-effective-claudemd-and.html) · [MCP setup](https://techpulsedaily92.blogspot.com/2026/12/how-to-connect-mcp-servers-to-claude.html) · [Subagents and worktrees](https://techpulsedaily92.blogspot.com/2026/12/claude-code-subagents-and-git-worktrees.html) · [Headless mode and GitHub Actions](https://techpulsedaily92.blogspot.com/2026/12/claude-code-headless-mode-and-github.html) · [Codex vs Antigravity vs Claude Code](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-openai-codex-cli-vs.html) · [API pricing: Opus 5.5 vs Astra vs Carbon](https://techpulsedaily92.blogspot.com/2026/12/claude-opus-55-vs-gpt-63-astra-vs.html) |
@@ -74,6 +76,13 @@ cd ../wt-alpha && bash worktree-init.sh && bash worktree-init.sh --check
 2. **Write only what the agent cannot read from the code.** A build command, a path, a limit, or a named invariant — not an architecture essay.
 3. **Make every line checkable.** "Never rename this event" is a warning; "keep the existing name or add a backward-compatible alias" is something an agent can act on.
 
+### 3-CLI Sandboxing & Config Quick Matrix
+
+[`cli-sandboxing-matrix.md`](cli-sandboxing-matrix.md) puts the sandbox and permission layers of Claude Code, OpenAI Codex CLI and Google Gemini CLI on one page: rule order and `settings.json` keys, config file locations, OS backends (Seatbelt, bubblewrap, Docker, gVisor, MXC, icacls), the hardened minimum for each, and a 60-second check that proves the sandbox is on. It links the three deep-dive guides and the side-by-side comparison.
+
+- Free: [AI Coding Cost Calculator (2026)](https://techpulsedaily92.blogspot.com/p/ai-coding-cost-calculator-2026.html) and [AI Coding Rules Generator](https://techpulsedaily92.blogspot.com/p/ai-coding-rules-generator-claudemd.html) (browser, nothing to install).
+- [2026 AI Coding Agent Starter Kit](https://jongho15.gumroad.com/l/ai-coding-starter-kit/LAUNCH30) — `LAUNCH30` is applied automatically at checkout, **$8.40 instead of $12**.
+
 ## Free tools that go with these templates
 
 - **[AI Coding Rules Generator](https://techpulsedaily92.blogspot.com/p/ai-coding-rules-generator-claudemd.html)** — answer a few questions in the browser and get a starting `CLAUDE.md` / `AGENTS.md`. Free, nothing to install.
@@ -82,7 +91,7 @@ cd ../wt-alpha && bash worktree-init.sh && bash worktree-init.sh --check
 
 ## Going further
 
-The **[Full 15-Template AI Coding Agent Starter Kit](https://jongho15.gumroad.com/l/ai-coding-starter-kit/LAUNCH30)** adds the pieces these three files deliberately leave out: hooks, path-scoped rules, a pre-PR review skill, five task prompts (bug triage, code review, PR description, refactor plan, test writer), Cursor rules, path-specific Copilot instructions and a hardened `settings.json`. $12 list, **30% off with `LAUNCH30`** at checkout.
+The **[Full 15-Template AI Coding Agent Starter Kit](https://jongho15.gumroad.com/l/ai-coding-starter-kit/LAUNCH30)** adds the pieces these three files deliberately leave out: hooks, path-scoped rules, a pre-PR review skill, five task prompts (bug triage, code review, PR description, refactor plan, test writer), Cursor rules, path-specific Copilot instructions and a hardened `settings.json`. $12 list; **`LAUNCH30` is applied automatically at checkout — $8.40 instead of $12**.
 
 ## Guides on the blog
 
