@@ -123,6 +123,9 @@ The **[Full 15-Template AI Coding Agent Starter Kit](https://jongho15.gumroad.co
 - [METR Audited Anthropic's Internal AI Agents: 100M+ Transcripts, ~50,000 Ensembles an Hour, and 0 of 861 Attacks Flagged](https://techpulsedaily92.blogspot.com/2026/12/metr-audited-anthropics-internal-ai.html)
 - [Google Gemini CLI settings.json, TOML Policy Engine & Sandboxing Setup Guide (2026)](https://techpulsedaily92.blogspot.com/2026/12/google-gemini-cli-settingsjson-toml.html)
 - [Claude Code vs OpenAI Codex CLI vs Google Gemini CLI (2026): Real Pricing, 10-Ticket Benchmark & Which Agent Wins](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-openai-codex-cli-vs_017357439.html)
+- [OpenAI Brings Stereo Sound Generation to ChatGPT & Codex: Limits, SynthID, Safety & the MIDI Scare (2026)](https://techpulsedaily92.blogspot.com/2026/12/openai-brings-stereo-sound-generation.html)
+- [One AGENTS.md for Claude Code, Codex CLI & Gemini CLI (2026): Unified Repo Rules Setup, Precedence & 5 Silent Traps](https://techpulsedaily92.blogspot.com/2026/12/one-agentsmd-for-claude-code-codex-cli.html)
+- [Cursor (Grok Build) vs GitHub Copilot vs Windsurf (Devin Desktop) (2026): Real Pricing, AI Credits & 5 Billing Traps](https://techpulsedaily92.blogspot.com/2026/12/cursor-grok-build-vs-github-copilot-vs.html)
 
 ## License
 
