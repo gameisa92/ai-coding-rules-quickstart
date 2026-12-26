@@ -13,6 +13,7 @@ Written and maintained by [TechPulse Daily](https://techpulsedaily92.blogspot.co
 | The three templates in this repo plus a PDF walkthrough | [Free Quickstart, $0+](https://jongho15.gumroad.com/l/ai-coding-rules-quickstart) |
 | Hooks, path-scoped rules, review skill, 5 task prompts | [Starter Kit, $8.40 with `LAUNCH30`](https://jongho15.gumroad.com/l/ai-coding-starter-kit/LAUNCH30) (list $12) |
 | Sandbox and permission settings for Claude Code, Codex CLI and Gemini CLI | [3-CLI Sandboxing & Config Quick Matrix](cli-sandboxing-matrix.md) |
+| What Grok Build (Cursor), GitHub Copilot and Devin Desktop (Windsurf) cost in 2026 | [3-Way AI IDE Pricing & Billing Matrix](ai-ide-pricing-matrix.md) |
 
 ## What is inside
 
@@ -66,6 +67,7 @@ cd ../wt-alpha && bash worktree-init.sh && bash worktree-init.sh --check
 | --- | --- |
 | Copy the three rule files | This repo, top level |
 | Sandbox and permission settings for the three CLIs | [`cli-sandboxing-matrix.md`](cli-sandboxing-matrix.md) |
+| AI IDE pricing, credits and billing traps (Grok Build, Copilot, Devin Desktop) | [`ai-ide-pricing-matrix.md`](ai-ide-pricing-matrix.md) |
 | Copy MCP configs | [`mcp-configs/`](mcp-configs/) |
 | Give a worktree its own ports and database | [`worktree-setup/`](worktree-setup/) |
 | Guides | [CLAUDE.md / AGENTS.md](https://techpulsedaily92.blogspot.com/2026/12/how-to-write-effective-claudemd-and.html) · [MCP setup](https://techpulsedaily92.blogspot.com/2026/12/how-to-connect-mcp-servers-to-claude.html) · [Subagents and worktrees](https://techpulsedaily92.blogspot.com/2026/12/claude-code-subagents-and-git-worktrees.html) · [Headless mode and GitHub Actions](https://techpulsedaily92.blogspot.com/2026/12/claude-code-headless-mode-and-github.html) · [Codex vs Antigravity vs Claude Code](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-openai-codex-cli-vs.html) · [API pricing: Opus 5.5 vs Astra vs Carbon](https://techpulsedaily92.blogspot.com/2026/12/claude-opus-55-vs-gpt-63-astra-vs.html) |
@@ -79,6 +81,13 @@ cd ../wt-alpha && bash worktree-init.sh && bash worktree-init.sh --check
 ### 3-CLI Sandboxing & Config Quick Matrix
 
 [`cli-sandboxing-matrix.md`](cli-sandboxing-matrix.md) puts the sandbox and permission layers of Claude Code, OpenAI Codex CLI and Google Gemini CLI on one page: rule order and `settings.json` keys, config file locations, OS backends (Seatbelt, bubblewrap, Docker, gVisor, MXC, icacls), the hardened minimum for each, and a 60-second check that proves the sandbox is on. It links the three deep-dive guides and the side-by-side comparison.
+
+- Free: [AI Coding Cost Calculator (2026)](https://techpulsedaily92.blogspot.com/p/ai-coding-cost-calculator-2026.html) and [AI Coding Rules Generator](https://techpulsedaily92.blogspot.com/p/ai-coding-rules-generator-claudemd.html) (browser, nothing to install).
+- [2026 AI Coding Agent Starter Kit](https://jongho15.gumroad.com/l/ai-coding-starter-kit/LAUNCH30) — `LAUNCH30` is applied automatically at checkout, **$8.40 instead of $12**.
+
+### 2026 AI IDE Pricing & Billing Matrix
+
+[`ai-ide-pricing-matrix.md`](ai-ide-pricing-matrix.md) lines up the late-2026 pricing of Cursor (now Grok Build / The X Subscription), GitHub Copilot (AI Credits, Base + Flex) and Windsurf (now Devin Desktop, daily and weekly quotas) on one page: every tier, what each one includes, the 5 hidden billing traps, a pick-this-if checklist and the official source links. Checked against the vendor docs on December 26, 2026.
 
 - Free: [AI Coding Cost Calculator (2026)](https://techpulsedaily92.blogspot.com/p/ai-coding-cost-calculator-2026.html) and [AI Coding Rules Generator](https://techpulsedaily92.blogspot.com/p/ai-coding-rules-generator-claudemd.html) (browser, nothing to install).
 - [2026 AI Coding Agent Starter Kit](https://jongho15.gumroad.com/l/ai-coding-starter-kit/LAUNCH30) — `LAUNCH30` is applied automatically at checkout, **$8.40 instead of $12**.
