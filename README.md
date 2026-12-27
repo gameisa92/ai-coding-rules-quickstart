@@ -135,6 +135,9 @@ The **[Full 15-Template AI Coding Agent Starter Kit](https://jongho15.gumroad.co
 - [OpenAI Brings Stereo Sound Generation to ChatGPT & Codex: Limits, SynthID, Safety & the MIDI Scare (2026)](https://techpulsedaily92.blogspot.com/2026/12/openai-brings-stereo-sound-generation.html)
 - [One AGENTS.md for Claude Code, Codex CLI & Gemini CLI (2026): Unified Repo Rules Setup, Precedence & 5 Silent Traps](https://techpulsedaily92.blogspot.com/2026/12/one-agentsmd-for-claude-code-codex-cli.html)
 - [Cursor (Grok Build) vs GitHub Copilot vs Windsurf (Devin Desktop) (2026): Real Pricing, AI Credits & 5 Billing Traps](https://techpulsedaily92.blogspot.com/2026/12/cursor-grok-build-vs-github-copilot-vs.html)
+- [Ant Group Open-Sources Ling-3.3-flash (560B MIT MoE): 2.75x Throughput, Benchmarks & Fine Print (2026)](https://techpulsedaily92.blogspot.com/2026/12/ant-group-open-sources-ling-33-flash.html)
+- [MCP Setup Across Claude Code, Codex CLI & Gemini CLI (2026): .mcp.json vs config.toml vs settings.json, Tool Filtering, Secret-Safe Env & 5 Silent Traps](https://techpulsedaily92.blogspot.com/2026/12/mcp-setup-across-claude-code-codex-cli.html)
+- [Lovable vs Bolt.new vs v0 by Vercel (2026): Credits vs Tokens, Real Pricing & 5 Silent Billing Traps](https://techpulsedaily92.blogspot.com/2026/12/lovable-vs-boltnew-vs-v0-by-vercel-2026.html)
 
 ## License
 
