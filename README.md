@@ -147,6 +147,9 @@ The **[Full 15-Template AI Coding Agent Starter Kit](https://jongho15.gumroad.co
 - [Ant Group Open-Sources Ling-3.3-flash (560B MIT MoE): 2.75x Throughput, Benchmarks & Fine Print (2026)](https://techpulsedaily92.blogspot.com/2026/12/ant-group-open-sources-ling-33-flash.html)
 - [MCP Setup Across Claude Code, Codex CLI & Gemini CLI (2026): .mcp.json vs config.toml vs settings.json, Tool Filtering, Secret-Safe Env & 5 Silent Traps](https://techpulsedaily92.blogspot.com/2026/12/mcp-setup-across-claude-code-codex-cli.html)
 - [Lovable vs Bolt.new vs v0 by Vercel (2026): Credits vs Tokens, Real Pricing & 5 Silent Billing Traps](https://techpulsedaily92.blogspot.com/2026/12/lovable-vs-boltnew-vs-v0-by-vercel-2026.html)
+- [Tencent Open-Weights Hy4.1 flash (220B MoE, 1M Context): Real Specs, Hy4 Benchmarks & the $50M License Catch (2026)](https://techpulsedaily92.blogspot.com/2026/12/tencent-open-weights-hy41-flash-220b.html)
+- [Headless CI/CD Automation Across Claude Code (claude -p), Codex CLI (codex exec) & Gemini CLI (gemini -p) (2026): Flags, JSON Schemas, Exit Codes & 5 Silent Traps](https://techpulsedaily92.blogspot.com/2026/12/headless-cicd-automation-across-claude.html)
+- [OpenRouter vs LiteLLM vs Cloudflare AI Gateway (2026): Real Fees, BYOK Limits & 5 Silent Billing Traps](https://techpulsedaily92.blogspot.com/2026/12/openrouter-vs-litellm-vs-cloudflare-ai.html)
 
 ## License
 
