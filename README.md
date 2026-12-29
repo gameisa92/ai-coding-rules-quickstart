@@ -159,6 +159,9 @@ The **[Full 15-Template AI Coding Agent Starter Kit](https://jongho15.gumroad.co
 - [Tencent Open-Weights Hy4.1 flash (220B MoE, 1M Context): Real Specs, Hy4 Benchmarks & the $50M License Catch (2026)](https://techpulsedaily92.blogspot.com/2026/12/tencent-open-weights-hy41-flash-220b.html)
 - [Headless CI/CD Automation Across Claude Code (claude -p), Codex CLI (codex exec) & Gemini CLI (gemini -p) (2026): Flags, JSON Schemas, Exit Codes & 5 Silent Traps](https://techpulsedaily92.blogspot.com/2026/12/headless-cicd-automation-across-claude.html)
 - [OpenRouter vs LiteLLM vs Cloudflare AI Gateway (2026): Real Fees, BYOK Limits & 5 Silent Billing Traps](https://techpulsedaily92.blogspot.com/2026/12/openrouter-vs-litellm-vs-cloudflare-ai.html)
+- [Amazon Bedrock Managed Agents for OpenAI (BMA, Preview): Managed Codex Harness, 4 Regions, IAM Auth & 5 Production Gotchas (2026)](https://techpulsedaily92.blogspot.com/2026/12/amazon-bedrock-managed-agents-for.html)
+- [Hooks & Lifecycle Guardrails Across Claude Code, OpenAI Codex CLI & Gemini CLI (2026): Events, Exit Codes, JSON Contracts & 5 Silent Traps](https://techpulsedaily92.blogspot.com/2026/12/hooks-lifecycle-guardrails-across.html)
+- [Langfuse vs LangSmith vs Braintrust (2026): Real Pricing, Billing Units & 5 Silent Traps](https://techpulsedaily92.blogspot.com/2026/12/langfuse-vs-langsmith-vs-braintrust.html)
 
 ## License
 
