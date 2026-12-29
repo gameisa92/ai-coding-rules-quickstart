@@ -16,6 +16,7 @@ Written and maintained by [TechPulse Daily](https://techpulsedaily92.blogspot.co
 | What Grok Build (Cursor), GitHub Copilot and Devin Desktop (Windsurf) cost in 2026 | [3-Way AI IDE Pricing & Billing Matrix](ai-ide-pricing-matrix.md) |
 | MCP server settings, env secrets and tool filtering for Claude Code, Codex CLI and Gemini CLI | [3-CLI MCP Setup & Secret-Safe Env Matrix](mcp-setup-matrix.md) |
 | Headless CI/CD flags, JSON schemas and exit codes for Claude Code, Codex CLI and Gemini CLI | [3-CLI Headless CI/CD & Exit-Code Matrix](headless-cicd-matrix.md) |
+| Gateway fees, BYOK allowances and rate caps for OpenRouter, LiteLLM and Cloudflare AI Gateway | [AI Gateway Pricing & Billing Matrix](ai-gateway-pricing-matrix.md) |
 
 ## What is inside
 
@@ -72,6 +73,7 @@ cd ../wt-alpha && bash worktree-init.sh && bash worktree-init.sh --check
 | AI IDE pricing, credits and billing traps (Grok Build, Copilot, Devin Desktop) | [`ai-ide-pricing-matrix.md`](ai-ide-pricing-matrix.md) |
 | MCP setup across Claude Code, Codex CLI and Gemini CLI (env, tool filters, timeouts) | [`mcp-setup-matrix.md`](mcp-setup-matrix.md) |
 | Headless CI/CD across Claude Code, Codex CLI and Gemini CLI (flags, schemas, exit codes) | [`headless-cicd-matrix.md`](headless-cicd-matrix.md) |
+| AI gateway fees, BYOK allowances and rate limits (OpenRouter, LiteLLM, Cloudflare AI Gateway) | [`ai-gateway-pricing-matrix.md`](ai-gateway-pricing-matrix.md) |
 | Copy MCP configs | [`mcp-configs/`](mcp-configs/) |
 | Give a worktree its own ports and database | [`worktree-setup/`](worktree-setup/) |
 | Guides | [CLAUDE.md / AGENTS.md](https://techpulsedaily92.blogspot.com/2026/12/how-to-write-effective-claudemd-and.html) · [MCP setup](https://techpulsedaily92.blogspot.com/2026/12/how-to-connect-mcp-servers-to-claude.html) · [Subagents and worktrees](https://techpulsedaily92.blogspot.com/2026/12/claude-code-subagents-and-git-worktrees.html) · [Headless mode and GitHub Actions](https://techpulsedaily92.blogspot.com/2026/12/claude-code-headless-mode-and-github.html) · [Codex vs Antigravity vs Claude Code](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-openai-codex-cli-vs.html) · [API pricing: Opus 5.5 vs Astra vs Carbon](https://techpulsedaily92.blogspot.com/2026/12/claude-opus-55-vs-gpt-63-astra-vs.html) |
@@ -106,6 +108,13 @@ cd ../wt-alpha && bash worktree-init.sh && bash worktree-init.sh --check
 ### 3-CLI Headless CI/CD & Exit-Code Matrix
 
 [`headless-cicd-matrix.md`](headless-cicd-matrix.md) lines up the headless CI/CD mode of Claude Code (`claude -p`, add `--bare`), OpenAI Codex CLI (`codex exec`) and Google Gemini CLI (`gemini -p`) on one page: the at-a-glance comparison of entry flags, default permission stance, structured output, schemas and error signals, copy-paste CI snippets for each CLI (including the `openai/codex-action@v1` two-job least-privilege pattern), the exit-code and `.is_error` gate table, the 5 silent traps and a 7-step checklist. Checked against the vendor docs on December 28, 2026.
+
+- Free: [AI Coding Cost Calculator (2026)](https://techpulsedaily92.blogspot.com/p/ai-coding-cost-calculator-2026.html) and [AI Coding Rules Generator](https://techpulsedaily92.blogspot.com/p/ai-coding-rules-generator-claudemd.html) (browser, nothing to install).
+- [2026 AI Coding Agent Starter Kit](https://jongho15.gumroad.com/l/ai-coding-starter-kit/LAUNCH30) — `LAUNCH30` is applied automatically at checkout, **$8.40 instead of $12**.
+
+### AI Gateway Pricing & Billing Matrix
+
+[`ai-gateway-pricing-matrix.md`](ai-gateway-pricing-matrix.md) lines up the 2026 fees, BYOK allowances and rate ceilings of OpenRouter, LiteLLM and Cloudflare AI Gateway on one page: the at-a-glance comparison of business models, the per-gateway fee and tier tables, the BYOK allowance change (1M free requests a month ended August 2026 → $25,000 of list-price inference a month, then 5%), Cloudflare's 200 req/60s Unified Billing cap, the 5 silent billing traps, a 5-point selection checklist and the official source links. Checked against the vendor docs on December 28, 2026.
 
 - Free: [AI Coding Cost Calculator (2026)](https://techpulsedaily92.blogspot.com/p/ai-coding-cost-calculator-2026.html) and [AI Coding Rules Generator](https://techpulsedaily92.blogspot.com/p/ai-coding-rules-generator-claudemd.html) (browser, nothing to install).
 - [2026 AI Coding Agent Starter Kit](https://jongho15.gumroad.com/l/ai-coding-starter-kit/LAUNCH30) — `LAUNCH30` is applied automatically at checkout, **$8.40 instead of $12**.
