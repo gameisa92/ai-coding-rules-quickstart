@@ -171,6 +171,9 @@ The **[Full 15-Template AI Coding Agent Starter Kit](https://jongho15.gumroad.co
 - [Amazon Bedrock Managed Agents for OpenAI (BMA, Preview): Managed Codex Harness, 4 Regions, IAM Auth & 5 Production Gotchas (2026)](https://techpulsedaily92.blogspot.com/2026/12/amazon-bedrock-managed-agents-for.html)
 - [Hooks & Lifecycle Guardrails Across Claude Code, OpenAI Codex CLI & Gemini CLI (2026): Events, Exit Codes, JSON Contracts & 5 Silent Traps](https://techpulsedaily92.blogspot.com/2026/12/hooks-lifecycle-guardrails-across.html)
 - [Langfuse vs LangSmith vs Braintrust (2026): Real Pricing, Billing Units & 5 Silent Traps](https://techpulsedaily92.blogspot.com/2026/12/langfuse-vs-langsmith-vs-braintrust.html)
+- [Google Confirms Gemini 4 Hydrogen & Carbon Code Theft: Dec 24-25 Breach Timeline, SEC Form 8-K & What's Still Unconfirmed (2026)](https://techpulsedaily92.blogspot.com/2026/12/google-confirms-gemini-4-hydrogen.html)
+- [Skills & Custom Subagents Across Claude Code, OpenAI Codex CLI & Gemini CLI (2026): Paths, Frontmatter, Triggers & 5 Silent Traps](https://techpulsedaily92.blogspot.com/2026/12/skills-custom-subagents-across-claude.html)
+- [E2B vs Modal vs Daytona v2 (2026): Real Pricing, Isolation Boundaries, Cold Starts & 5 Hidden Traps](https://techpulsedaily92.blogspot.com/2026/12/e2b-vs-modal-vs-daytona-v2-2026-real.html)
 
 ## License
 
