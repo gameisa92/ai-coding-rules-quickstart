@@ -17,6 +17,7 @@ Written and maintained by [TechPulse Daily](https://techpulsedaily92.blogspot.co
 | MCP server settings, env secrets and tool filtering for Claude Code, Codex CLI and Gemini CLI | [3-CLI MCP Setup & Secret-Safe Env Matrix](mcp-setup-matrix.md) |
 | Headless CI/CD flags, JSON schemas and exit codes for Claude Code, Codex CLI and Gemini CLI | [3-CLI Headless CI/CD & Exit-Code Matrix](headless-cicd-matrix.md) |
 | Gateway fees, BYOK allowances and rate caps for OpenRouter, LiteLLM and Cloudflare AI Gateway | [AI Gateway Pricing & Billing Matrix](ai-gateway-pricing-matrix.md) |
+| Hook events, exit codes, JSON contracts and timeouts for Claude Code, Codex CLI and Gemini CLI | [3-CLI Hooks & Lifecycle Guardrails Matrix](hooks-guardrails-matrix.md) |
 
 ## What is inside
 
@@ -74,6 +75,7 @@ cd ../wt-alpha && bash worktree-init.sh && bash worktree-init.sh --check
 | MCP setup across Claude Code, Codex CLI and Gemini CLI (env, tool filters, timeouts) | [`mcp-setup-matrix.md`](mcp-setup-matrix.md) |
 | Headless CI/CD across Claude Code, Codex CLI and Gemini CLI (flags, schemas, exit codes) | [`headless-cicd-matrix.md`](headless-cicd-matrix.md) |
 | AI gateway fees, BYOK allowances and rate limits (OpenRouter, LiteLLM, Cloudflare AI Gateway) | [`ai-gateway-pricing-matrix.md`](ai-gateway-pricing-matrix.md) |
+| Hooks across Claude Code, Codex CLI and Gemini CLI (events, exit codes, JSON contracts, timeouts) | [`hooks-guardrails-matrix.md`](hooks-guardrails-matrix.md) |
 | Copy MCP configs | [`mcp-configs/`](mcp-configs/) |
 | Give a worktree its own ports and database | [`worktree-setup/`](worktree-setup/) |
 | Guides | [CLAUDE.md / AGENTS.md](https://techpulsedaily92.blogspot.com/2026/12/how-to-write-effective-claudemd-and.html) · [MCP setup](https://techpulsedaily92.blogspot.com/2026/12/how-to-connect-mcp-servers-to-claude.html) · [Subagents and worktrees](https://techpulsedaily92.blogspot.com/2026/12/claude-code-subagents-and-git-worktrees.html) · [Headless mode and GitHub Actions](https://techpulsedaily92.blogspot.com/2026/12/claude-code-headless-mode-and-github.html) · [Codex vs Antigravity vs Claude Code](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-openai-codex-cli-vs.html) · [API pricing: Opus 5.5 vs Astra vs Carbon](https://techpulsedaily92.blogspot.com/2026/12/claude-opus-55-vs-gpt-63-astra-vs.html) |
@@ -115,6 +117,13 @@ cd ../wt-alpha && bash worktree-init.sh && bash worktree-init.sh --check
 ### AI Gateway Pricing & Billing Matrix
 
 [`ai-gateway-pricing-matrix.md`](ai-gateway-pricing-matrix.md) lines up the 2026 fees, BYOK allowances and rate ceilings of OpenRouter, LiteLLM and Cloudflare AI Gateway on one page: the at-a-glance comparison of business models, the per-gateway fee and tier tables, the BYOK allowance change (1M free requests a month ended August 2026 → $25,000 of list-price inference a month, then 5%), Cloudflare's 200 req/60s Unified Billing cap, the 5 silent billing traps, a 5-point selection checklist and the official source links. Checked against the vendor docs on December 28, 2026.
+
+- Free: [AI Coding Cost Calculator (2026)](https://techpulsedaily92.blogspot.com/p/ai-coding-cost-calculator-2026.html) and [AI Coding Rules Generator](https://techpulsedaily92.blogspot.com/p/ai-coding-rules-generator-claudemd.html) (browser, nothing to install).
+- [2026 AI Coding Agent Starter Kit](https://jongho15.gumroad.com/l/ai-coding-starter-kit/LAUNCH30) — `LAUNCH30` is applied automatically at checkout, **$8.40 instead of $12**.
+
+### 3-CLI Hooks & Lifecycle Guardrails Matrix
+
+[`hooks-guardrails-matrix.md`](hooks-guardrails-matrix.md) lines up the hook and lifecycle guardrail systems of Claude Code, OpenAI Codex CLI and Google Gemini CLI on one page: the event-name mapping (`PreToolUse` vs `BeforeTool`, 35 / 14 / 11 events), the shared exit-code contract (exit 0 reads JSON, exit 2 blocks, everything else fails open), the deny and rewrite JSON for each CLI, the trust gates (Claude workspace trust, Codex `/hooks` hash, Gemini fingerprint), timeout units (seconds vs seconds vs milliseconds), the 5 silent traps that fail open and a 7-step checklist for production hooks. Checked against the vendor docs on December 29, 2026.
 
 - Free: [AI Coding Cost Calculator (2026)](https://techpulsedaily92.blogspot.com/p/ai-coding-cost-calculator-2026.html) and [AI Coding Rules Generator](https://techpulsedaily92.blogspot.com/p/ai-coding-rules-generator-claudemd.html) (browser, nothing to install).
 - [2026 AI Coding Agent Starter Kit](https://jongho15.gumroad.com/l/ai-coding-starter-kit/LAUNCH30) — `LAUNCH30` is applied automatically at checkout, **$8.40 instead of $12**.
