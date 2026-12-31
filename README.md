@@ -183,6 +183,9 @@ The **[Full 15-Template AI Coding Agent Starter Kit](https://jongho15.gumroad.co
 - [Google Confirms Gemini 4 Hydrogen & Carbon Code Theft: Dec 24-25 Breach Timeline, SEC Form 8-K & What's Still Unconfirmed (2026)](https://techpulsedaily92.blogspot.com/2026/12/google-confirms-gemini-4-hydrogen.html)
 - [Skills & Custom Subagents Across Claude Code, OpenAI Codex CLI & Gemini CLI (2026): Paths, Frontmatter, Triggers & 5 Silent Traps](https://techpulsedaily92.blogspot.com/2026/12/skills-custom-subagents-across-claude.html)
 - [E2B vs Modal vs Daytona v2 (2026): Real Pricing, Isolation Boundaries, Cold Starts & 5 Hidden Traps](https://techpulsedaily92.blogspot.com/2026/12/e2b-vs-modal-vs-daytona-v2-2026-real.html)
+- [Anthropic's Hidden Claude Desktop Device Check ('Umber Finch'): Official Disclosure, Patched Versions, What Was Collected vs. Offline Teardown & Action Checklist (2026)](https://techpulsedaily92.blogspot.com/2026/12/anthropics-hidden-claude-desktop-device.html)
+- [Permissions, Sandboxing & Approval Modes Across Claude Code, OpenAI Codex CLI & Gemini CLI (2026)](https://techpulsedaily92.blogspot.com/2026/12/permissions-sandboxing-approval-modes.html)
+- [Temporal Cloud vs Inngest vs Trigger.dev (2026): Real Pricing, Billing Units, Limits & 5 Hidden Traps](https://techpulsedaily92.blogspot.com/2026/12/temporal-cloud-vs-inngest-vs-triggerdev.html)
 
 ## License
 
