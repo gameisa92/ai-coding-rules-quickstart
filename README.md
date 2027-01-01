@@ -19,6 +19,7 @@ Written and maintained by [TechPulse Daily](https://techpulsedaily92.blogspot.co
 | Gateway fees, BYOK allowances and rate caps for OpenRouter, LiteLLM and Cloudflare AI Gateway | [AI Gateway Pricing & Billing Matrix](ai-gateway-pricing-matrix.md) |
 | Hook events, exit codes, JSON contracts and timeouts for Claude Code, Codex CLI and Gemini CLI | [3-CLI Hooks & Lifecycle Guardrails Matrix](hooks-guardrails-matrix.md) |
 | Skill folders, frontmatter, triggers and custom subagents for Claude Code, Codex CLI and Gemini CLI | [3-CLI Skills & Custom Subagents Matrix](skills-subagents-matrix.md) |
+| Session resume, compaction, checkpoints and memory across Claude Code, Codex CLI and Gemini CLI | [3-CLI Sessions, Compaction & Memory Matrix](cli-sessions-memory-matrix.md) |
 
 ## What is inside
 
@@ -78,6 +79,7 @@ cd ../wt-alpha && bash worktree-init.sh && bash worktree-init.sh --check
 | AI gateway fees, BYOK allowances and rate limits (OpenRouter, LiteLLM, Cloudflare AI Gateway) | [`ai-gateway-pricing-matrix.md`](ai-gateway-pricing-matrix.md) |
 | Hooks across Claude Code, Codex CLI and Gemini CLI (events, exit codes, JSON contracts, timeouts) | [`hooks-guardrails-matrix.md`](hooks-guardrails-matrix.md) |
 | Skills and custom subagents across Claude Code, Codex CLI and Gemini CLI (SKILL.md paths, frontmatter, triggers) | [`skills-subagents-matrix.md`](skills-subagents-matrix.md) |
+| Sessions, compaction, checkpoints and memory across Claude Code, Codex CLI and Gemini CLI (resume, fork, rewind, memory caps) | [`cli-sessions-memory-matrix.md`](cli-sessions-memory-matrix.md) |
 | Copy MCP configs | [`mcp-configs/`](mcp-configs/) |
 | Give a worktree its own ports and database | [`worktree-setup/`](worktree-setup/) |
 | Guides | [CLAUDE.md / AGENTS.md](https://techpulsedaily92.blogspot.com/2026/12/how-to-write-effective-claudemd-and.html) · [MCP setup](https://techpulsedaily92.blogspot.com/2026/12/how-to-connect-mcp-servers-to-claude.html) · [Subagents and worktrees](https://techpulsedaily92.blogspot.com/2026/12/claude-code-subagents-and-git-worktrees.html) · [Headless mode and GitHub Actions](https://techpulsedaily92.blogspot.com/2026/12/claude-code-headless-mode-and-github.html) · [Codex vs Antigravity vs Claude Code](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-openai-codex-cli-vs.html) · [API pricing: Opus 5.5 vs Astra vs Carbon](https://techpulsedaily92.blogspot.com/2026/12/claude-opus-55-vs-gpt-63-astra-vs.html) |
@@ -133,6 +135,13 @@ cd ../wt-alpha && bash worktree-init.sh && bash worktree-init.sh --check
 ### 3-CLI Skills & Custom Subagents Matrix
 
 [`skills-subagents-matrix.md`](skills-subagents-matrix.md) lines up skills (`SKILL.md`) and custom subagents across Claude Code, OpenAI Codex CLI and Google Gemini CLI on one page: where each CLI reads skills from and how one `.agents/skills/<name>/SKILL.md` folder is shared through a Claude Code symlink, the frontmatter keys each one reads, how invocation is triggered (Codex 0.176.0+ hides descriptions from its initial list), custom slash commands and the three agent file formats (`.claude/agents/*.md`, `.codex/agents/*.toml`, `.gemini/agents/*.md`), the 5 silent traps and a 7-step checklist. Checked against the vendor docs on December 30, 2026.
+
+- Free: [AI Coding Cost Calculator (2026)](https://techpulsedaily92.blogspot.com/p/ai-coding-cost-calculator-2026.html) and [AI Coding Rules Generator](https://techpulsedaily92.blogspot.com/p/ai-coding-rules-generator-claudemd.html) (browser, nothing to install).
+- [2026 AI Coding Agent Starter Kit](https://jongho15.gumroad.com/l/ai-coding-starter-kit/LAUNCH30) — `LAUNCH30` is applied automatically at checkout, **$8.40 instead of $12**.
+
+### 3-CLI Sessions, Compaction & Memory Matrix
+
+[`cli-sessions-memory-matrix.md`](cli-sessions-memory-matrix.md) lines up session resume, compaction, checkpoints and persistent memory across Claude Code, OpenAI Codex CLI and Google Gemini CLI on one page: resume and fork flags (Claude `/branch` and `--fork-session`, Codex `codex fork <ID> --worktree`, Gemini `/resume save <tag>`), compaction triggers and what survives (Claude root `CLAUDE.md` and unscoped rules reload while `paths:` rules do not; Codex `model_auto_compact_token_limit`; Gemini `model.compressionThreshold` 0.5), the three rollback models (Claude `/rewind` on by default for 100 snapshots, Codex Git checkpoints, Gemini `/restore` off until enabled), auto-memory defaults and caps (`MEMORY.md` first 200 lines or 25KB; Codex memories off by default), the 5 silent traps and a 7-step checklist. Checked against the vendor docs on January 1, 2027.
 
 - Free: [AI Coding Cost Calculator (2026)](https://techpulsedaily92.blogspot.com/p/ai-coding-cost-calculator-2026.html) and [AI Coding Rules Generator](https://techpulsedaily92.blogspot.com/p/ai-coding-rules-generator-claudemd.html) (browser, nothing to install).
 - [2026 AI Coding Agent Starter Kit](https://jongho15.gumroad.com/l/ai-coding-starter-kit/LAUNCH30) — `LAUNCH30` is applied automatically at checkout, **$8.40 instead of $12**.
