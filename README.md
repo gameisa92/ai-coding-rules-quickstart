@@ -195,6 +195,9 @@ The **[Full 15-Template AI Coding Agent Starter Kit](https://jongho15.gumroad.co
 - [Anthropic's Hidden Claude Desktop Device Check ('Umber Finch'): Official Disclosure, Patched Versions, What Was Collected vs. Offline Teardown & Action Checklist (2026)](https://techpulsedaily92.blogspot.com/2026/12/anthropics-hidden-claude-desktop-device.html)
 - [Permissions, Sandboxing & Approval Modes Across Claude Code, OpenAI Codex CLI & Gemini CLI (2026)](https://techpulsedaily92.blogspot.com/2026/12/permissions-sandboxing-approval-modes.html)
 - [Temporal Cloud vs Inngest vs Trigger.dev (2026): Real Pricing, Billing Units, Limits & 5 Hidden Traps](https://techpulsedaily92.blogspot.com/2026/12/temporal-cloud-vs-inngest-vs-triggerdev.html)
+- [Oracle's $15.7B Supplier Loan & OpenAI's Jalapeño AI Chip: What SEC Filings Confirm vs. What Remains Reported (2026–2027)](https://techpulsedaily92.blogspot.com/2027/01/oracles-157b-supplier-loan-openais.html)
+- [Sessions, Compaction, Checkpoints & Memory Across Claude Code, OpenAI Codex CLI & Gemini CLI (2026–2027)](https://techpulsedaily92.blogspot.com/2027/01/sessions-compaction-checkpoints-memory.html)
+- [Pinecone vs Qdrant Cloud vs turbopuffer (2026–2027): Real Pricing, Billing Units, Limits & 5 Hidden Traps](https://techpulsedaily92.blogspot.com/2027/01/pinecone-vs-qdrant-cloud-vs-turbopuffer.html)
 
 ## License
 
