@@ -20,6 +20,7 @@ Written and maintained by [TechPulse Daily](https://techpulsedaily92.blogspot.co
 | Hook events, exit codes, JSON contracts and timeouts for Claude Code, Codex CLI and Gemini CLI | [3-CLI Hooks & Lifecycle Guardrails Matrix](hooks-guardrails-matrix.md) |
 | Skill folders, frontmatter, triggers and custom subagents for Claude Code, Codex CLI and Gemini CLI | [3-CLI Skills & Custom Subagents Matrix](skills-subagents-matrix.md) |
 | Session resume, compaction, checkpoints and memory across Claude Code, Codex CLI and Gemini CLI | [3-CLI Sessions, Compaction & Memory Matrix](cli-sessions-memory-matrix.md) |
+| Model selection, reasoning effort, fast mode and quota controls for Claude Code, Codex CLI and Gemini CLI | [3-CLI Model, Effort & Fast Mode Cost Matrix](cli-model-cost-matrix.md) |
 
 ## What is inside
 
@@ -80,6 +81,7 @@ cd ../wt-alpha && bash worktree-init.sh && bash worktree-init.sh --check
 | Hooks across Claude Code, Codex CLI and Gemini CLI (events, exit codes, JSON contracts, timeouts) | [`hooks-guardrails-matrix.md`](hooks-guardrails-matrix.md) |
 | Skills and custom subagents across Claude Code, Codex CLI and Gemini CLI (SKILL.md paths, frontmatter, triggers) | [`skills-subagents-matrix.md`](skills-subagents-matrix.md) |
 | Sessions, compaction, checkpoints and memory across Claude Code, Codex CLI and Gemini CLI (resume, fork, rewind, memory caps) | [`cli-sessions-memory-matrix.md`](cli-sessions-memory-matrix.md) |
+| Model selection, reasoning effort, fast mode and quota limits across Claude Code, Codex CLI and Gemini CLI (effort defaults, /fast pricing, caches) | [`cli-model-cost-matrix.md`](cli-model-cost-matrix.md) |
 | Copy MCP configs | [`mcp-configs/`](mcp-configs/) |
 | Give a worktree its own ports and database | [`worktree-setup/`](worktree-setup/) |
 | Guides | [CLAUDE.md / AGENTS.md](https://techpulsedaily92.blogspot.com/2026/12/how-to-write-effective-claudemd-and.html) · [MCP setup](https://techpulsedaily92.blogspot.com/2026/12/how-to-connect-mcp-servers-to-claude.html) · [Subagents and worktrees](https://techpulsedaily92.blogspot.com/2026/12/claude-code-subagents-and-git-worktrees.html) · [Headless mode and GitHub Actions](https://techpulsedaily92.blogspot.com/2026/12/claude-code-headless-mode-and-github.html) · [Codex vs Antigravity vs Claude Code](https://techpulsedaily92.blogspot.com/2026/12/claude-code-vs-openai-codex-cli-vs.html) · [API pricing: Opus 5.5 vs Astra vs Carbon](https://techpulsedaily92.blogspot.com/2026/12/claude-opus-55-vs-gpt-63-astra-vs.html) |
@@ -142,6 +144,13 @@ cd ../wt-alpha && bash worktree-init.sh && bash worktree-init.sh --check
 ### 3-CLI Sessions, Compaction & Memory Matrix
 
 [`cli-sessions-memory-matrix.md`](cli-sessions-memory-matrix.md) lines up session resume, compaction, checkpoints and persistent memory across Claude Code, OpenAI Codex CLI and Google Gemini CLI on one page: resume and fork flags (Claude `/branch` and `--fork-session`, Codex `codex fork <ID> --worktree`, Gemini `/resume save <tag>`), compaction triggers and what survives (Claude root `CLAUDE.md` and unscoped rules reload while `paths:` rules do not; Codex `model_auto_compact_token_limit`; Gemini `model.compressionThreshold` 0.5), the three rollback models (Claude `/rewind` on by default for 100 snapshots, Codex Git checkpoints, Gemini `/restore` off until enabled), auto-memory defaults and caps (`MEMORY.md` first 200 lines or 25KB; Codex memories off by default), the 5 silent traps and a 7-step checklist. Checked against the vendor docs on January 1, 2027.
+
+- Free: [AI Coding Cost Calculator (2026)](https://techpulsedaily92.blogspot.com/p/ai-coding-cost-calculator-2026.html) and [AI Coding Rules Generator](https://techpulsedaily92.blogspot.com/p/ai-coding-rules-generator-claudemd.html) (browser, nothing to install).
+- [2026 AI Coding Agent Starter Kit](https://jongho15.gumroad.com/l/ai-coding-starter-kit/LAUNCH30) — `LAUNCH30` is applied automatically at checkout, **$8.40 instead of $12**.
+
+### 3-CLI Model, Effort & Fast Mode Cost Matrix
+
+[`cli-model-cost-matrix.md`](cli-model-cost-matrix.md) lines up model selection, reasoning effort, Fast/Ultrafast speed tiers and quota windows across Claude Code, OpenAI Codex CLI and Google Gemini CLI on one page: model precedence stacks, the effort ladder and its config trap (top-level `effortLevel` ignored for Opus 5.5+, save per model under `modelSettings`), Claude `/fast` pricing (Fable 5.2 $16/$80, Opus 5.5 $8/$40, up to 2.5x), separate fast-mode caches and usage-credit billing, Codex Fast (1.5x) and Ultrafast (4.5x–8x) multipliers and the 3x GPT-6.2 promo that rises to 6x on March 1, 2027, Codex five-hour message windows and Gemini CLI daily request quotas (1,000 / 1,500 / 2,000), the 5 hidden traps and a 7-step checklist. Checked against the vendor docs on January 2, 2027.
 
 - Free: [AI Coding Cost Calculator (2026)](https://techpulsedaily92.blogspot.com/p/ai-coding-cost-calculator-2026.html) and [AI Coding Rules Generator](https://techpulsedaily92.blogspot.com/p/ai-coding-rules-generator-claudemd.html) (browser, nothing to install).
 - [2026 AI Coding Agent Starter Kit](https://jongho15.gumroad.com/l/ai-coding-starter-kit/LAUNCH30) — `LAUNCH30` is applied automatically at checkout, **$8.40 instead of $12**.
