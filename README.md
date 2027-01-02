@@ -207,6 +207,9 @@ The **[Full 15-Template AI Coding Agent Starter Kit](https://jongho15.gumroad.co
 - [Oracle's $15.7B Supplier Loan & OpenAI's Jalapeño AI Chip: What SEC Filings Confirm vs. What Remains Reported (2026–2027)](https://techpulsedaily92.blogspot.com/2027/01/oracles-157b-supplier-loan-openais.html)
 - [Sessions, Compaction, Checkpoints & Memory Across Claude Code, OpenAI Codex CLI & Gemini CLI (2026–2027)](https://techpulsedaily92.blogspot.com/2027/01/sessions-compaction-checkpoints-memory.html)
 - [Pinecone vs Qdrant Cloud vs turbopuffer (2026–2027): Real Pricing, Billing Units, Limits & 5 Hidden Traps](https://techpulsedaily92.blogspot.com/2027/01/pinecone-vs-qdrant-cloud-vs-turbopuffer.html)
+- [New York RAISE Act Takes Effect Jan 1, 2027: 72-Hour Incident Reporting, 6 Registered AI Labs & How It Compares to CA SB 53 and IL SB 315](https://techpulsedaily92.blogspot.com/2027/01/new-york-raise-act-takes-effect-jan-1.html)
+- [Model Selection, Reasoning Effort, Fast Mode & Quota Controls Across Claude Code, OpenAI Codex CLI & Gemini CLI (2026–2027)](https://techpulsedaily92.blogspot.com/2027/01/model-selection-reasoning-effort-fast.html)
+- [Firecrawl vs Tavily vs Exa (2026–2027): Real Pricing, Credit Math, Rate Limits & 5 Hidden Traps](https://techpulsedaily92.blogspot.com/2027/01/firecrawl-vs-tavily-vs-exa-20262027.html)
 
 ## License
 
